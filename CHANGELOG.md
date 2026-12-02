@@ -1,3 +1,6 @@
+# 12.1.7-20261202-1
+* Updated Retail TOC to match 12.1.7
+
 # 12.1.5-20261118-1
 * Fix cancelling the options dialog not reverting changed settings.
 * Fix filter selection sometimes being out of date after toggling enabled filters or resetting to defaults.
